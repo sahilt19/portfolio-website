@@ -12,14 +12,20 @@ export default function Home() {
           </p>
         </section>
         
-        <section className="max-w-3xl text-center space-y-5">
+        <section className="max-w-3xl w-full text-center space-y-5">
           <h2 className="text-2xl font-semibold text-gray-900">Currently:</h2>
-          <p className="text-black text-lg space-y-2">
-            - Building <span className="font-semibold">Aer </span>, your secretary that lives on your devices, anticipating you requests before you ask <br/>
-            - Training and Fine-Tuning LLM's in my free time <br/>
-            - Data Analysis Intern at UCincy's Housing Ops <br/>
-          </p>
+          <div className="space-y-3 text-black text-center text-lg">
+            <p>- Building <span className="font-semibold">Aer </span>, your secretary that lives on your devices, anticipating you requests before you ask </p>
+          </div>
+          <div className="space-y-3 text-black text-left text-lg">
+            <p> - Training and Fine-Tuning LLM's in my free time </p>
+          </div>
+          <div className="space-y-3 text-black text-left text-lg">
+            <p>- Data Analysis Intern at UCincy's Housing Ops</p>
+          </div>
+          
         </section>
+
 
 
         <section className="max-w-3xl text-center space-y-5">
@@ -51,6 +57,7 @@ export default function Home() {
 
         <section className="max-w-3xl text-center space-y-5">
           <h2 className="text-2xl font-semibold text-gray-900">Pet projects:</h2>
+
         </section>
       </main>
     </div>
