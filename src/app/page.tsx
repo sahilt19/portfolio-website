@@ -1,59 +1,57 @@
 import Image from "next/image";
 
-// export default function Home() {
-//   return (
-//     <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen bg-[#0B0B0A] p-8 pb-20 gap-16 sm:p-20">
 
-//       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-//         <Image
-//           className = "pointer-events-none select-none"
-//           src="/retroPC4.svg"
-//           alt="Next.js logo"
-//           fill
-//           priority
-//         />
-//         <div className="absolute left-[35%] top-[27%] w-[29%] h-[50%] overflow-y-auto rounded-[12px] bg-[#f3f3f0]/90 p-6">
-//           {/* your scrollable content */}
-//         </div>
-//       </main>
-//     </div>
-//     // <div className="relative w-full max-w-[720px] aspect-[570/466]">
-//     //   <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-//     //     <Image
-//     //       src="/retroPC4.svg"
-//     //       alt="Retro PC"
-//     //       fill
-//     //       priority
-//     //       className="pointer-events-none select-none"
-//     //     />
-//     //     <div className="absolute left-[22%] top-[16%] w-[58%] h-[50%] overflow-y-auto rounded-[12px] bg-[#f3f3f0]/90 p-6">
-//     //       {/* your scrollable content */}
-//     //     </div>
-//     //   </main>
-//     // </div>
-
-//   );
-// }
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen bg-white p-8 pb-20 gap-16 sm:p-20">
-      <main className="row-start-2 flex w-full justify-center">
-        <div className="relative w-[min(90vw,900px)]">
-          {/* keeps 570×466 ratio */}
-          <div className="pb-[81.75%]" />
+    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-start justify-items-center min-h-screen bg-white p-8 pb-20 gap-16 sm:p-20">
+      <main className="row-start-2 flex flex-col w-full justify-center items-center gap-12">
+        <section className="max-w-3xl text-center space-y-5">
+          <h1 className="text-5xl font-bold text-gray-900">Sahil Thakare</h1>
+          <p className="text-black text-lg">
+            Junior Honrs. student studying CS and Math at Cincy
+          </p>
+        </section>
+        
+        <section className="max-w-3xl text-center space-y-5">
+          <h2 className="text-2xl font-semibold text-gray-900">Currently:</h2>
+          <p className="text-black text-lg space-y-2">
+            - Building <span className="font-semibold">Aer </span>, your secretary that lives on your devices, anticipating you requests before you ask <br/>
+            - Training and Fine-Tuning LLM's in my free time <br/>
+            - Data Analysis Intern at UCincy's Housing Ops <br/>
+          </p>
+        </section>
 
-          <Image
-            src="/retroPC4.svg"
-            alt="Retro PC"
-            fill
-            priority
-            className="absolute inset-0 object-contain pointer-events-none select-none"
-          />
 
-          <div className="absolute left-[23%] top-[27%] w-[52%] h-[49%] overflow-y-auto rounded-[12px] bg-[#f3f3f0]/90 p-6">
-            {/* scrollable content */}
+        <section className="max-w-3xl text-center space-y-5">
+          <h2 className="text-2xl font-semibold text-gray-900">In the past:</h2>
+
+          <div className="space-y-3 text-left">
+            <div className="flex justify-between gap-20 text-black text-lg">
+              <span>TA for Computer Systems CS 2011 @ UCincy</span>
+              <span className="text-gray-600">Jan 2025 – Apr 2025</span>
+            </div>
+            <div className="flex justify-between gap-20 text-black text-lg">
+              <span>Wheel speed sensor software upgrades @ Bendix CVS</span>
+              <span className="text-gray-600">May 2024 – July 2024</span>
+            </div>
+            <div className="flex justify-between gap-20 text-black text-lg">
+              <span>Internal software tools @ Bendix CVS</span>
+              <span className="text-gray-600">Aug 2023 – Dec 2023</span>
+            </div>
+            <div className="flex justify-between gap-20 text-black text-lg">
+              <span>Honors Research: automate data collection @ Eng. Ed dept.</span>
+              <span className="text-gray-600">May 2023 – Jul 2023</span>
+            </div>
+            <div className="flex justify-between gap-20 text-black text-lg">
+              <span>TA for Physics 2 @ Ucincy</span>
+              <span className="text-gray-600">Jan 2023 – Apr 2023</span>
+            </div>
           </div>
-        </div>
+        </section>
+
+        <section className="max-w-3xl text-center space-y-5">
+          <h2 className="text-2xl font-semibold text-gray-900">Pet projects:</h2>
+        </section>
       </main>
     </div>
   );
