@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 
 
 export default function Home() {
@@ -56,10 +56,10 @@ export default function Home() {
             <p>- Building <span className="font-semibold">Aer </span>, your secretary that lives on your devices, anticipating you requests before you ask </p>
           </div>
           <div className="space-y-3 text-black text-left text-lg">
-            <p> - Training and Fine-Tuning LLM's at  <a href = "https://jiangtianyu.com/lab/index.html" className="underline hover:text-gray-600 transition-colors">CincyNLP Lab</a> </p>
+            <p> - Training and Fine-Tuning LLMs at  <a href = "https://jiangtianyu.com/lab/index.html" className="underline hover:text-gray-600 transition-colors">CincyNLP Lab</a> </p>
           </div>
           <div className="space-y-3 text-black text-left text-lg">
-            <p>- Data Analysis Intern at UCincy's Housing Ops</p>
+            <p>- Data Analysis Intern at UCincy&apos;s Housing Ops</p>
           </div>
           
         </section>
